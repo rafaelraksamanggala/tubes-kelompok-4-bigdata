@@ -1,0 +1,41 @@
+test_id,tindakan,alasan
+T4-036,dibuang,"Ganda dengan T4-113 s.d. T4-115 (DOI, tabel, dan nilai propagation sama)"
+T4-037,dibuang,"Ganda dengan T4-113 s.d. T4-115 (DOI, tabel, dan nilai propagation sama)"
+T4-038,dibuang,"Ganda dengan T4-113 s.d. T4-115 (DOI, tabel, dan nilai propagation sama)"
+T4-028,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-029,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-030,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-031,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-032,ditandai,"26,5 J/m2 sangat rendah, tetapi sama dengan abstrak jurnal (polym18050572). Dipakai"
+T4-034,ditandai,"Jurnal tidak konsisten: abstrak 415,2 J/m2, teks hasil 412,5 J/m2. Dipakai nilai spreadsheet"
+T4-160,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Dipakai, lalu diuji tanpa S32"
+T4-161,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Dipakai, lalu diuji tanpa S32"
+T4-162,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Dipakai, lalu diuji tanpa S32"
+T4-163,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Dipakai, lalu diuji tanpa S32"
+T4-164,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Dipakai, lalu diuji tanpa S32"
+T4-165,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Dipakai, lalu diuji tanpa S32"
+T4-164,dikoreksi,"Toughener tertulis 'Tidak ada', padahal laminat FBVEs di jurnal adalah laminat dijahit"
+T4-165,dikoreksi,"Toughener tertulis 'Tidak ada', padahal laminat FBVEs di jurnal adalah laminat dijahit"
+T4-055,dibuang,Tidak punya G_Ic propagation (target model)
+T4-056,dibuang,Tidak punya G_Ic propagation (target model)
+T4-075,dibuang,Tidak punya G_Ic propagation (target model)
+T4-076,dibuang,Tidak punya G_Ic propagation (target model)
+T4-082,dibuang,Tidak punya G_Ic propagation (target model)
+T4-083,dibuang,Tidak punya G_Ic propagation (target model)
+T4-084,dibuang,Tidak punya G_Ic propagation (target model)
+T4-088,dibuang,Tidak punya G_Ic propagation (target model)
+T4-089,dibuang,Tidak punya G_Ic propagation (target model)
+T4-090,dibuang,Tidak punya G_Ic propagation (target model)
+T4-091,dibuang,Tidak punya G_Ic propagation (target model)
+T4-092,dibuang,Tidak punya G_Ic propagation (target model)
+T4-093,dibuang,Tidak punya G_Ic propagation (target model)
+T4-121,dibuang,Tidak punya G_Ic propagation (target model)
+T4-122,dibuang,Tidak punya G_Ic propagation (target model)
+T4-123,dibuang,Tidak punya G_Ic propagation (target model)
+T4-124,dibuang,Tidak punya G_Ic propagation (target model)
+T4-154,dibuang,Tidak punya G_Ic propagation (target model)
+T4-155,dibuang,Tidak punya G_Ic propagation (target model)
+T4-156,dibuang,Tidak punya G_Ic propagation (target model)
+T4-157,dibuang,Tidak punya G_Ic propagation (target model)
+T4-158,dibuang,Tidak punya G_Ic propagation (target model)
+T4-159,dibuang,Tidak punya G_Ic propagation (target model)

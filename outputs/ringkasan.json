@@ -1,0 +1,54 @@
+{
+  "n_mentah": 201,
+  "n_mentah_terverifikasi": 41,
+  "n_dipakai": 171,
+  "n_terverifikasi": 34,
+  "n_belum": 137,
+  "n_sumber": 36,
+  "n_ganda": 3,
+  "n_satuan": 4,
+  "n_tanpa_prop": 23,
+  "n_tidak_dibedakan": 22,
+  "target_min": 26.5,
+  "target_median": 918.8,
+  "target_maks": 11789.17,
+  "model": {
+    "nama": "gradient_boosting",
+    "fitur": "inti+tambahan",
+    "log": true,
+    "label": "Gradient Boosting | inti+tambahan | target log"
+  },
+  "mae_model": 842.4035466298961,
+  "mae_median": 892.205716374269,
+  "mae_model_min": 769.5604211225897,
+  "mae_model_maks": 922.5303826162577,
+  "menang": 18,
+  "mae_fold": 856.1323296558887,
+  "mae_fold_sd": 873.9298820124957,
+  "rmse_fold": 1250.6607086109245,
+  "rmse_fold_sd": 1433.3916746949578,
+  "mae_fold_median": 920.6966806722688,
+  "mae_fold_median_sd": 809.8400382418698,
+  "rmse_fold_median": 1272.684107043417,
+  "rmse_fold_median_sd": 1384.657525310114,
+  "r2": -0.1499237098370123,
+  "dalam_2x": 0.6081871345029239,
+  "dalam_2x_median": 0.5263157894736842,
+  "mae_bersarang": 928.2108937472191,
+  "mae_bersarang_median": 917.531052631579,
+  "mae_acak_baris": 438.3972031651983,
+  "mae_per_jurnal": 852.9294629602526,
+  "tanpa_s32": {
+    "model": 598.4405291081082,
+    "median": 633.3807727272726
+  },
+  "terverifikasi_saja": {
+    "model": 558.9808211029258,
+    "median": 421.47941176470584
+  },
+  "fitur_teratas": [
+    "jenis_matriks",
+    "suhu_curing_c",
+    "tebal_2h_mm"
+  ]
+}
