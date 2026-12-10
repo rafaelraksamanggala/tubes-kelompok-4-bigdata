@@ -1,6 +1,9 @@
 # Cek kualitas demo dan slide (antislop Delivery Gate), 10 Des 2026
 
-Diuji di Linux dengan Chrome otomatis (desktop 1280 px dan HP 390 px), Streamlit 1.68. **Belum diuji di Windows, termasuk `run.bat`.**
+Versi 200 baris, diuji di Linux dengan Streamlit 1.68. **Belum diuji di Windows, termasuk `run.bat`.**
+
+Diulang untuk versi ini: 45 pilihan di 8 dropdown tanpa exception (AppTest), tampilan desktop 1280 px dan HP 390 px tanpa geser horizontal dan tanpa error konsol (Chrome otomatis), label sumbu grafik, validasi file slide, dan 8 slide dilihat.
+Tidak diulang sejak versi 171 baris: kontras, keyboard, tinggi kontrol, isian angka, tombol bantuan, file hilang atau rusak. Status di tabel untuk butir itu berasal dari versi lama; tata letaknya tidak diubah.
 
 ## Hard Gate
 
@@ -29,4 +32,4 @@ Diuji di Linux dengan Chrome otomatis (desktop 1280 px dan HP 390 px), Streamlit
 | Warna | PASS | Tinta gelap dan abu, satu aksen jingga untuk perkiraan dan beban P |
 | Fokus utama | PASS | Demo: angka perkiraan. Slide: satu pesan per judul |
 | Motif identitas | PASS | Spesimen DCB; di slide, retaknya maju sebagai penanda halaman |
-| Slide | PASS | 7 slide lolos validasi file dan dilihat satu per satu. Dirender dengan LibreOffice, cek sekali di PowerPoint |
+| Slide | PASS | 8 slide lolos validasi file dan dilihat. Dirender dengan LibreOffice, cek sekali di PowerPoint |

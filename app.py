@@ -17,6 +17,7 @@ RARE_ROWS = 5
 DOSE_BY_TYPE = {
     "nanopengisi": "kadar_wt_persen",
     "veil/nanoserat polimer": "berat_areal_gsm",
+    "pengubah matriks (karet/termoplastik)": "kadar_wt_persen",
     "film termoplastik": "tebal_film_um",
     "lapisan resin/adhesif": "tebal_film_um",
     "jahitan": "jarak_jahit_mm",
@@ -154,9 +155,10 @@ with result:
         f"(MAE). Menebak median saja meleset {summary['mae_median']:.0f} J/m². "
         f"Hanya {summary['dalam_2x']:.0%} prediksi uji yang berada dalam rentang 2x nilai jurnal."
     )
+    full = summary["sensitivitas"][1]
     st.write(
-        "Selisih terhadap median itu hilang saat proses memilih model ikut diuji "
-        f"({summary['mae_bersarang']:.0f} vs {summary['mae_bersarang_median']:.0f} J/m²). "
+        f"Angka itu bergantung pada pilihan data. Pada semua {full['n']} baris yang layak, "
+        f"model yang sama meleset {full['model_terpilih']:.0f} J/m² dan tebakan median {full['median']:.0f} J/m². "
         "Jangan pakai angka ini untuk keputusan desain."
     )
 
@@ -180,7 +182,7 @@ with result:
     points = pd.concat([points, pd.DataFrame(
         {TARGET: [round(estimate)], "test_id": ["perkiraan"], "doi": ["model"], "kelompok": ["perkiraan"]})])
     domain = [0.8 * min(data[TARGET].min(), estimate), 1.2 * max(data[TARGET].max(), estimate)]
-    x = alt.X(f"{TARGET}:Q", scale=alt.Scale(type="log", domain=domain, nice=False), title="G_Ic propagation (J/m²)")
+    x = alt.X(f"{TARGET}:Q", scale=alt.Scale(type="log", domain=domain, nice=False), title="G_Ic propagation (J/m²)", axis=alt.Axis(values=[30, 100, 200, 500, 1000, 2000, 3000]))
     tooltip = ["test_id", alt.Tooltip(f"{TARGET}:Q", title="J/m²"), "doi"]
     base = alt.Chart(points)
     ticks = base.transform_filter(alt.datum.kelompok != "perkiraan").mark_tick(thickness=1.5, size=34).encode(

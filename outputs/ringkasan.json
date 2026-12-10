@@ -1,54 +1,82 @@
 {
-  "n_mentah": 201,
+  "n_mentah": 500,
   "n_mentah_terverifikasi": 41,
-  "n_dipakai": 171,
+  "n_dipakai": 200,
   "n_terverifikasi": 34,
-  "n_belum": 137,
-  "n_sumber": 36,
+  "n_belum": 166,
+  "n_sumber": 40,
   "n_ganda": 3,
   "n_satuan": 4,
-  "n_tanpa_prop": 23,
-  "n_tidak_dibedakan": 22,
+  "n_tanpa_prop": 144,
+  "n_tidak_dibedakan": 0,
+  "n_layak": 349,
+  "n_ekstraksi_ai": 86,
+  "tingkat_mutu": {
+    "A": 34,
+    "B": 166
+  },
+  "sensitivitas": [
+    {
+      "data": "200 baris dipilih",
+      "n": 200,
+      "sumber": 40,
+      "model_terpilih": 395.0544693175991,
+      "gb_log": 456.08388282826763,
+      "median": 485.2338000000001
+    },
+    {
+      "data": "semua baris layak",
+      "n": 349,
+      "sumber": 73,
+      "model_terpilih": 749.1565439289858,
+      "gb_log": 690.3014146701088,
+      "median": 746.62426504298
+    },
+    {
+      "data": "semua layak tanpa S32",
+      "n": 343,
+      "sumber": 72,
+      "model_terpilih": 562.8529424764322,
+      "gb_log": 567.4291296051096,
+      "median": 620.4325087463556
+    }
+  ],
   "target_min": 26.5,
-  "target_median": 918.8,
-  "target_maks": 11789.17,
+  "target_median": 702.0,
+  "target_maks": 2854.0,
   "model": {
-    "nama": "gradient_boosting",
-    "fitur": "inti+tambahan",
-    "log": true,
-    "label": "Gradient Boosting | inti+tambahan | target log"
+    "nama": "random_forest",
+    "fitur": "inti",
+    "log": false,
+    "label": "Random Forest | inti | target asli"
   },
-  "mae_model": 842.4035466298961,
-  "mae_median": 892.205716374269,
-  "mae_model_min": 769.5604211225897,
-  "mae_model_maks": 922.5303826162577,
-  "menang": 18,
-  "mae_fold": 856.1323296558887,
-  "mae_fold_sd": 873.9298820124957,
-  "rmse_fold": 1250.6607086109245,
-  "rmse_fold_sd": 1433.3916746949578,
-  "mae_fold_median": 920.6966806722688,
-  "mae_fold_median_sd": 809.8400382418698,
-  "rmse_fold_median": 1272.684107043417,
-  "rmse_fold_median_sd": 1384.657525310114,
-  "r2": -0.1499237098370123,
-  "dalam_2x": 0.6081871345029239,
-  "dalam_2x_median": 0.5263157894736842,
-  "mae_bersarang": 928.2108937472191,
-  "mae_bersarang_median": 917.531052631579,
-  "mae_acak_baris": 438.3972031651983,
-  "mae_per_jurnal": 852.9294629602526,
-  "tanpa_s32": {
-    "model": 598.4405291081082,
-    "median": 633.3807727272726
-  },
+  "mae_model": 395.0544693175991,
+  "mae_median": 485.2338000000001,
+  "mae_model_min": 369.2937278693996,
+  "mae_model_maks": 458.05736558340027,
+  "menang": 20,
+  "mae_fold": 396.2769443076457,
+  "mae_fold_sd": 93.81578647142624,
+  "rmse_fold": 509.67400575420527,
+  "rmse_fold_sd": 149.65387355973846,
+  "mae_fold_median": 503.92695000000003,
+  "mae_fold_median_sd": 154.73835138896564,
+  "rmse_fold_median": 616.9300652123644,
+  "rmse_fold_median_sd": 188.63606051093382,
+  "r2": 0.17375700772263758,
+  "dalam_2x": 0.735,
+  "dalam_2x_median": 0.585,
+  "mae_bersarang": 439.7207840136967,
+  "mae_bersarang_median": 503.92695,
+  "mae_acak_baris": 242.73942636655156,
+  "mae_per_jurnal": 396.27694430764575,
   "terverifikasi_saja": {
-    "model": 558.9808211029258,
+    "model": 469.87044440538034,
     "median": 421.47941176470584
   },
   "fitur_teratas": [
     "jenis_matriks",
-    "suhu_curing_c",
-    "tebal_2h_mm"
+    "kadar_wt_persen",
+    "arsitektur"
   ]
 }
