@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn>=1.6
+matplotlib
+openpyxl
+altair
+streamlit>=1.68

@@ -1,0 +1,4 @@
+data,n,sumber,model_terpilih,gb_log,median
+200 baris dipilih,200,40,395.1,456.1,485.2
+semua baris layak,349,73,749.2,690.3,746.6
+semua layak tanpa S32,343,72,562.9,567.4,620.4

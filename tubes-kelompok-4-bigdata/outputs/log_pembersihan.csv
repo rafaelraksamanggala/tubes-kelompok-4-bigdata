@@ -1,0 +1,311 @@
+test_id,tindakan,alasan
+T4-036,dibuang,"Ganda dengan T4-113 s.d. T4-115 (DOI, tabel, dan nilai propagation sama)"
+T4-037,dibuang,"Ganda dengan T4-113 s.d. T4-115 (DOI, tabel, dan nilai propagation sama)"
+T4-038,dibuang,"Ganda dengan T4-113 s.d. T4-115 (DOI, tabel, dan nilai propagation sama)"
+T4-028,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-029,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-030,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-031,dibuang,"Satuan tidak bisa dipastikan: jurnal (polym13234103) mencetak J/mm2, yang tidak masuk akal, dan nilai propagation hanya ada di Gambar 5 tanpa angka"
+T4-032,ditandai,"26,5 J/m2 sangat rendah, tetapi sama dengan abstrak jurnal (polym18050572). Dipakai"
+T4-034,ditandai,"Jurnal tidak konsisten: abstrak 415,2 J/m2, teks hasil 412,5 J/m2. Dipakai nilai spreadsheet"
+T4-160,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Pengaruhnya diuji dengan dan tanpa S32"
+T4-161,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Pengaruhnya diuji dengan dan tanpa S32"
+T4-162,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Pengaruhnya diuji dengan dan tanpa S32"
+T4-163,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Pengaruhnya diuji dengan dan tanpa S32"
+T4-164,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Pengaruhnya diuji dengan dan tanpa S32"
+T4-165,ditandai,"Nilai ekstrem, cocok dengan Gambar 10 salinan terbuka jurnal. Pengaruhnya diuji dengan dan tanpa S32"
+T4-164,dikoreksi,"Toughener tertulis 'Tidak ada', padahal laminat FBVEs di jurnal adalah laminat dijahit"
+T4-165,dikoreksi,"Toughener tertulis 'Tidak ada', padahal laminat FBVEs di jurnal adalah laminat dijahit"
+T4-055,dibuang,Tidak punya G_Ic propagation (target model)
+T4-056,dibuang,Tidak punya G_Ic propagation (target model)
+T4-075,dibuang,Tidak punya G_Ic propagation (target model)
+T4-076,dibuang,Tidak punya G_Ic propagation (target model)
+T4-082,dibuang,Tidak punya G_Ic propagation (target model)
+T4-083,dibuang,Tidak punya G_Ic propagation (target model)
+T4-084,dibuang,Tidak punya G_Ic propagation (target model)
+T4-088,dibuang,Tidak punya G_Ic propagation (target model)
+T4-089,dibuang,Tidak punya G_Ic propagation (target model)
+T4-090,dibuang,Tidak punya G_Ic propagation (target model)
+T4-091,dibuang,Tidak punya G_Ic propagation (target model)
+T4-092,dibuang,Tidak punya G_Ic propagation (target model)
+T4-093,dibuang,Tidak punya G_Ic propagation (target model)
+T4-121,dibuang,Tidak punya G_Ic propagation (target model)
+T4-122,dibuang,Tidak punya G_Ic propagation (target model)
+T4-123,dibuang,Tidak punya G_Ic propagation (target model)
+T4-124,dibuang,Tidak punya G_Ic propagation (target model)
+T4-154,dibuang,Tidak punya G_Ic propagation (target model)
+T4-155,dibuang,Tidak punya G_Ic propagation (target model)
+T4-156,dibuang,Tidak punya G_Ic propagation (target model)
+T4-157,dibuang,Tidak punya G_Ic propagation (target model)
+T4-158,dibuang,Tidak punya G_Ic propagation (target model)
+T4-159,dibuang,Tidak punya G_Ic propagation (target model)
+T4-202,dibuang,Tidak punya G_Ic propagation (target model)
+T4-203,dibuang,Tidak punya G_Ic propagation (target model)
+T4-204,dibuang,Tidak punya G_Ic propagation (target model)
+T4-205,dibuang,Tidak punya G_Ic propagation (target model)
+T4-206,dibuang,Tidak punya G_Ic propagation (target model)
+T4-207,dibuang,Tidak punya G_Ic propagation (target model)
+T4-208,dibuang,Tidak punya G_Ic propagation (target model)
+T4-211,dibuang,Tidak punya G_Ic propagation (target model)
+T4-212,dibuang,Tidak punya G_Ic propagation (target model)
+T4-213,dibuang,Tidak punya G_Ic propagation (target model)
+T4-214,dibuang,Tidak punya G_Ic propagation (target model)
+T4-215,dibuang,Tidak punya G_Ic propagation (target model)
+T4-216,dibuang,Tidak punya G_Ic propagation (target model)
+T4-217,dibuang,Tidak punya G_Ic propagation (target model)
+T4-218,dibuang,Tidak punya G_Ic propagation (target model)
+T4-219,dibuang,Tidak punya G_Ic propagation (target model)
+T4-220,dibuang,Tidak punya G_Ic propagation (target model)
+T4-221,dibuang,Tidak punya G_Ic propagation (target model)
+T4-222,dibuang,Tidak punya G_Ic propagation (target model)
+T4-223,dibuang,Tidak punya G_Ic propagation (target model)
+T4-224,dibuang,Tidak punya G_Ic propagation (target model)
+T4-225,dibuang,Tidak punya G_Ic propagation (target model)
+T4-226,dibuang,Tidak punya G_Ic propagation (target model)
+T4-227,dibuang,Tidak punya G_Ic propagation (target model)
+T4-228,dibuang,Tidak punya G_Ic propagation (target model)
+T4-229,dibuang,Tidak punya G_Ic propagation (target model)
+T4-230,dibuang,Tidak punya G_Ic propagation (target model)
+T4-231,dibuang,Tidak punya G_Ic propagation (target model)
+T4-232,dibuang,Tidak punya G_Ic propagation (target model)
+T4-233,dibuang,Tidak punya G_Ic propagation (target model)
+T4-234,dibuang,Tidak punya G_Ic propagation (target model)
+T4-235,dibuang,Tidak punya G_Ic propagation (target model)
+T4-246,dibuang,Tidak punya G_Ic propagation (target model)
+T4-276,dibuang,Tidak punya G_Ic propagation (target model)
+T4-277,dibuang,Tidak punya G_Ic propagation (target model)
+T4-308,dibuang,Tidak punya G_Ic propagation (target model)
+T4-310,dibuang,Tidak punya G_Ic propagation (target model)
+T4-311,dibuang,Tidak punya G_Ic propagation (target model)
+T4-312,dibuang,Tidak punya G_Ic propagation (target model)
+T4-313,dibuang,Tidak punya G_Ic propagation (target model)
+T4-314,dibuang,Tidak punya G_Ic propagation (target model)
+T4-324,dibuang,Tidak punya G_Ic propagation (target model)
+T4-325,dibuang,Tidak punya G_Ic propagation (target model)
+T4-326,dibuang,Tidak punya G_Ic propagation (target model)
+T4-327,dibuang,Tidak punya G_Ic propagation (target model)
+T4-328,dibuang,Tidak punya G_Ic propagation (target model)
+T4-329,dibuang,Tidak punya G_Ic propagation (target model)
+T4-339,dibuang,Tidak punya G_Ic propagation (target model)
+T4-340,dibuang,Tidak punya G_Ic propagation (target model)
+T4-341,dibuang,Tidak punya G_Ic propagation (target model)
+T4-342,dibuang,Tidak punya G_Ic propagation (target model)
+T4-343,dibuang,Tidak punya G_Ic propagation (target model)
+T4-344,dibuang,Tidak punya G_Ic propagation (target model)
+T4-345,dibuang,Tidak punya G_Ic propagation (target model)
+T4-346,dibuang,Tidak punya G_Ic propagation (target model)
+T4-347,dibuang,Tidak punya G_Ic propagation (target model)
+T4-348,dibuang,Tidak punya G_Ic propagation (target model)
+T4-349,dibuang,Tidak punya G_Ic propagation (target model)
+T4-350,dibuang,Tidak punya G_Ic propagation (target model)
+T4-351,dibuang,Tidak punya G_Ic propagation (target model)
+T4-352,dibuang,Tidak punya G_Ic propagation (target model)
+T4-353,dibuang,Tidak punya G_Ic propagation (target model)
+T4-354,dibuang,Tidak punya G_Ic propagation (target model)
+T4-355,dibuang,Tidak punya G_Ic propagation (target model)
+T4-356,dibuang,Tidak punya G_Ic propagation (target model)
+T4-357,dibuang,Tidak punya G_Ic propagation (target model)
+T4-358,dibuang,Tidak punya G_Ic propagation (target model)
+T4-359,dibuang,Tidak punya G_Ic propagation (target model)
+T4-360,dibuang,Tidak punya G_Ic propagation (target model)
+T4-361,dibuang,Tidak punya G_Ic propagation (target model)
+T4-362,dibuang,Tidak punya G_Ic propagation (target model)
+T4-367,dibuang,Tidak punya G_Ic propagation (target model)
+T4-368,dibuang,Tidak punya G_Ic propagation (target model)
+T4-369,dibuang,Tidak punya G_Ic propagation (target model)
+T4-370,dibuang,Tidak punya G_Ic propagation (target model)
+T4-374,dibuang,Tidak punya G_Ic propagation (target model)
+T4-375,dibuang,Tidak punya G_Ic propagation (target model)
+T4-386,dibuang,Tidak punya G_Ic propagation (target model)
+T4-387,dibuang,Tidak punya G_Ic propagation (target model)
+T4-388,dibuang,Tidak punya G_Ic propagation (target model)
+T4-389,dibuang,Tidak punya G_Ic propagation (target model)
+T4-397,dibuang,Tidak punya G_Ic propagation (target model)
+T4-398,dibuang,Tidak punya G_Ic propagation (target model)
+T4-399,dibuang,Tidak punya G_Ic propagation (target model)
+T4-400,dibuang,Tidak punya G_Ic propagation (target model)
+T4-401,dibuang,Tidak punya G_Ic propagation (target model)
+T4-402,dibuang,Tidak punya G_Ic propagation (target model)
+T4-403,dibuang,Tidak punya G_Ic propagation (target model)
+T4-406,dibuang,Tidak punya G_Ic propagation (target model)
+T4-407,dibuang,Tidak punya G_Ic propagation (target model)
+T4-408,dibuang,Tidak punya G_Ic propagation (target model)
+T4-409,dibuang,Tidak punya G_Ic propagation (target model)
+T4-410,dibuang,Tidak punya G_Ic propagation (target model)
+T4-411,dibuang,Tidak punya G_Ic propagation (target model)
+T4-412,dibuang,Tidak punya G_Ic propagation (target model)
+T4-413,dibuang,Tidak punya G_Ic propagation (target model)
+T4-414,dibuang,Tidak punya G_Ic propagation (target model)
+T4-415,dibuang,Tidak punya G_Ic propagation (target model)
+T4-416,dibuang,Tidak punya G_Ic propagation (target model)
+T4-417,dibuang,Tidak punya G_Ic propagation (target model)
+T4-418,dibuang,Tidak punya G_Ic propagation (target model)
+T4-440,dibuang,Tidak punya G_Ic propagation (target model)
+T4-441,dibuang,Tidak punya G_Ic propagation (target model)
+T4-442,dibuang,Tidak punya G_Ic propagation (target model)
+T4-482,dibuang,Tidak punya G_Ic propagation (target model)
+T4-483,dibuang,Tidak punya G_Ic propagation (target model)
+T4-484,dibuang,Tidak punya G_Ic propagation (target model)
+T4-485,dibuang,Tidak punya G_Ic propagation (target model)
+T4-486,dibuang,Tidak punya G_Ic propagation (target model)
+T4-487,dibuang,Tidak punya G_Ic propagation (target model)
+T4-488,dibuang,Tidak punya G_Ic propagation (target model)
+T4-489,dibuang,Tidak punya G_Ic propagation (target model)
+T4-490,dibuang,Tidak punya G_Ic propagation (target model)
+T4-492,dibuang,Tidak punya G_Ic propagation (target model)
+T4-493,dibuang,Tidak punya G_Ic propagation (target model)
+T4-494,dibuang,Tidak punya G_Ic propagation (target model)
+T4-495,dibuang,Tidak punya G_Ic propagation (target model)
+T4-496,dibuang,Tidak punya G_Ic propagation (target model)
+T4-497,dibuang,Tidak punya G_Ic propagation (target model)
+T4-499,dibuang,Tidak punya G_Ic propagation (target model)
+T4-500,dibuang,Tidak punya G_Ic propagation (target model)
+T4-057,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-058,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-059,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-060,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-061,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-062,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-078,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-079,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-080,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-081,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-134,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-138,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-139,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-140,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-141,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-142,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-143,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-144,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-145,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-146,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-147,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-148,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-149,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-150,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-151,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-152,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-153,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-160,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-161,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-162,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-163,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-164,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-165,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-172,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-173,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-174,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-175,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-176,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-177,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-178,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-179,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-180,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-181,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-182,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-183,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-184,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-185,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-186,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-187,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-188,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-193,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-194,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-197,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-198,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-199,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-200,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-201,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-236,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-237,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-238,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-239,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-240,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-241,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-242,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-243,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-244,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-245,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-247,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-248,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-249,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-250,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-251,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-252,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-296,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-297,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-298,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-299,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-300,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-307,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-309,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-315,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-316,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-317,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-318,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-319,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-320,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-321,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-322,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-323,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-330,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-331,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-332,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-333,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-334,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-335,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-336,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-337,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-338,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-363,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-364,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-365,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-366,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-371,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-372,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-373,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-376,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-377,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-378,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-379,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-390,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-391,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-392,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-393,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-394,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-395,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-396,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-404,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-405,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-419,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-428,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-429,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-430,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-431,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-432,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-433,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-434,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-435,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-438,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-439,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-443,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-458,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-459,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-460,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-461,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-462,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-463,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-464,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-465,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-466,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-467,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-468,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-469,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-470,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-471,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-472,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-473,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-474,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-475,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"
+T4-476,tidak dipilih,"Layak, tetapi di luar 200 baris menurut urutan mutu"

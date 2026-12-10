@@ -1,0 +1,53 @@
+definisi_asli,kategori,jumlah_baris
+"Konstanta G_prop dari fit R-curve (Eq. 3, tanpa λ)",plateau R-curve,3
+Nilai konvergen R-curve (perkiraan),plateau R-curve,1
+Plateau R-curve,plateau R-curve,1
+Plateau R-curve (Gs),plateau R-curve,16
+Plateau R-curve (a = 60–90 mm),plateau R-curve,1
+Plateau R-curve (perkiraan dari teks),plateau R-curve,8
+Plateau R-curve (steady-state),plateau R-curve,30
+Rata-rata plateau R-curve,plateau R-curve,13
+Dari 5 mm perpanjangan retak sampai retak stabil terakhir,rata-rata rentang rambat,3
+Energi perambatan total (G = A/(a·w)),rata-rata rentang rambat,2
+"G_I,R pada panjang retak 48-80 mm",rata-rata rentang rambat,7
+G_IC rata-rata metode area (DIN EN 6033),rata-rata rentang rambat,6
+G_IR rata-rata,rata-rata rentang rambat,1
+G_Ic rata-rata (crack 2–4 in),rata-rata rentang rambat,16
+Rata-rata,rata-rata rentang rambat,1
+Rata-rata 25 mm pertama perpanjangan retak,rata-rata rentang rambat,3
+Rata-rata G pada delaminasi 30-60 mm,rata-rata rentang rambat,2
+Rata-rata GI saat Δa > 10 mm,rata-rata rentang rambat,9
+Rata-rata G_I (Table 1),rata-rata rentang rambat,3
+Rata-rata G_I selama pertumbuhan stabil,rata-rata rentang rambat,4
+"Rata-rata G_I,R (a = 47–90 mm)",rata-rata rentang rambat,7
+"Rata-rata G_I,R (a = 48–90 mm)",rata-rata rentang rambat,1
+Rata-rata R-curve,rata-rata rentang rambat,3
+Rata-rata R-curve dari titik 5% compliance,rata-rata rentang rambat,3
+Rata-rata R-curve dari titik 5% sampai akhir,rata-rata rentang rambat,2
+Rata-rata a = 50–100 mm,rata-rata rentang rambat,7
+Rata-rata propagasi,rata-rata rentang rambat,6
+Rata-rata propagasi saja (tanpa initiation),rata-rata rentang rambat,7
+Rata-rata propagation,rata-rata rentang rambat,8
+Rata-rata tiap marker 1 mm,rata-rata rentang rambat,12
+Rata-rata Δa 15–65 mm,rata-rata rentang rambat,6
+(kosong),tidak jelas,4
+Continuous crack growth,tidak jelas,16
+GIC-P (propagasi),tidak jelas,16
+"G_IC,PROP (R-curve)",tidak jelas,4
+G_IR (propagasi),tidak jelas,2
+NR,tidak jelas,19
+Propagasi,tidak jelas,42
+Propagasi setelah 30 mm,tidak jelas,2
+Tidak dibedakan (GIC Tabel 3),tidak jelas,3
+Tidak dibedakan (GIC Tabel 4),tidak jelas,3
+Tidak dibedakan (GIc DCB Tabel 2),tidak jelas,2
+"Tidak dibedakan (GIc Tabel 4, SD 0.05)",tidak jelas,1
+Tidak dibedakan (G_IC Tabel 1),tidak jelas,4
+Tidak dibedakan (G_IC teks),tidak jelas,3
+Tidak dibedakan (nilai G_IC Tabel 3),tidak jelas,6
+G pada a = 85 mm,titik atau beban maksimum,8
+G_IC pada panjang retak 85 mm,titik atau beban maksimum,5
+Max. PROP,titik atau beban maksimum,2
+Nilai setelah titik 5%/Max,titik atau beban maksimum,13
+Propagasi dari beban maksimum (fit LEFM),titik atau beban maksimum,1
+Propagasi dari puncak beban (fit LEFM),titik atau beban maksimum,1

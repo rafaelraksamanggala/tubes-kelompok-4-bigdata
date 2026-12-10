@@ -1,0 +1,66 @@
+fold,n_uji,jurnal_uji,MAE,RMSE,konfigurasi
+1,40,8,364.9875,457.5611762376699,Baseline median
+2,40,8,392.0075,445.00764796798717,Baseline median
+3,40,8,442.56625,587.2463649312782,Baseline median
+4,40,8,584.4060000000001,694.1076143077528,Baseline median
+5,40,8,735.6675,900.7275226171341,Baseline median
+1,40,8,312.6819450329531,490.7862243744826,Ridge | inti | target asli
+2,40,8,567.3919896339019,648.4520529163099,Ridge | inti | target asli
+3,40,8,333.3086836443548,446.18063290925716,Ridge | inti | target asli
+4,40,8,609.239264388674,786.8588848218795,Ridge | inti | target asli
+5,40,8,790.536538657167,1019.8317453941709,Ridge | inti | target asli
+1,40,8,500.5561110015011,1241.1154660007446,Ridge | inti | target log
+2,40,8,439.6182809852642,509.62191973734645,Ridge | inti | target log
+3,40,8,383.7541704831051,497.3100218203895,Ridge | inti | target log
+4,40,8,511.6785137629922,697.4883676227805,Ridge | inti | target log
+5,40,8,856.4469164954484,1039.4356449686536,Ridge | inti | target log
+1,40,8,338.1387409369469,403.7524953438263,Ridge | inti+tambahan | target asli
+2,40,8,1379.296579658011,2339.825512213972,Ridge | inti+tambahan | target asli
+3,40,8,440.36805926443566,502.82489368582367,Ridge | inti+tambahan | target asli
+4,40,8,516.7279578773898,649.2126898395654,Ridge | inti+tambahan | target asli
+5,40,8,904.5876320172225,1109.8224467601651,Ridge | inti+tambahan | target asli
+1,40,8,383.8606443427003,608.7410152520341,Ridge | inti+tambahan | target log
+2,40,8,520.8270860530738,581.3680110806116,Ridge | inti+tambahan | target log
+3,40,8,653.8418125215992,713.2593277959336,Ridge | inti+tambahan | target log
+4,40,8,509.81943614274235,712.2527919506584,Ridge | inti+tambahan | target log
+5,40,8,928.1097019489613,1158.9107149034012,Ridge | inti+tambahan | target log
+1,40,8,313.70106500052725,403.9679597663155,Random Forest | inti | target asli
+2,40,8,342.6664243594167,391.92130402847266,Random Forest | inti | target asli
+3,40,8,336.4288808255159,407.68144328495316,Random Forest | inti | target asli
+4,40,8,457.4417844405434,648.0696370610846,Random Forest | inti | target asli
+5,40,8,531.1465669122254,696.7296846302008,Random Forest | inti | target asli
+1,40,8,378.80634130255646,488.60547237590157,Random Forest | inti | target log
+2,40,8,278.63681811829844,331.65997326784577,Random Forest | inti | target log
+3,40,8,399.1337547893456,499.0255959937679,Random Forest | inti | target log
+4,40,8,430.5244069116112,653.089069810622,Random Forest | inti | target log
+5,40,8,670.742867902319,836.8527359372194,Random Forest | inti | target log
+1,40,8,377.1289293555063,489.6119003166682,Random Forest | inti+tambahan | target asli
+2,40,8,401.58118309375084,455.2331904516177,Random Forest | inti+tambahan | target asli
+3,40,8,353.94627303685553,451.33002883269614,Random Forest | inti+tambahan | target asli
+4,40,8,482.4407536525997,636.0813165829279,Random Forest | inti+tambahan | target asli
+5,40,8,591.4594547039959,769.2873256566311,Random Forest | inti+tambahan | target asli
+1,40,8,435.37349089023985,566.9319870406571,Random Forest | inti+tambahan | target log
+2,40,8,306.0610792077608,380.8118813025126,Random Forest | inti+tambahan | target log
+3,40,8,477.42227409476,589.8026078920415,Random Forest | inti+tambahan | target log
+4,40,8,460.0394179280517,649.5065122439944,Random Forest | inti+tambahan | target log
+5,40,8,788.0994920418485,992.7291896906586,Random Forest | inti+tambahan | target log
+1,40,8,313.07844236841845,429.2454290688008,Gradient Boosting | inti | target asli
+2,40,8,350.8721270611585,412.74326939561604,Gradient Boosting | inti | target asli
+3,40,8,370.5928951300142,440.54880456353305,Gradient Boosting | inti | target asli
+4,40,8,535.0646819807044,710.2260532291203,Gradient Boosting | inti | target asli
+5,40,8,545.8548832159181,712.5436929521492,Gradient Boosting | inti | target asli
+1,40,8,391.8746946278685,529.8246982790688,Gradient Boosting | inti | target log
+2,40,8,286.36826664443765,346.9960254496445,Gradient Boosting | inti | target log
+3,40,8,481.50588466402894,605.1266312386281,Gradient Boosting | inti | target log
+4,40,8,469.17483934318517,661.4047025319302,Gradient Boosting | inti | target log
+5,40,8,691.1516729301162,855.0444101907744,Gradient Boosting | inti | target log
+1,40,8,370.84857563016726,487.9974909166176,Gradient Boosting | inti+tambahan | target asli
+2,40,8,370.2288170551935,444.8478939061836,Gradient Boosting | inti+tambahan | target asli
+3,40,8,391.71137703859733,462.4946189149385,Gradient Boosting | inti+tambahan | target asli
+4,40,8,508.6946123074057,665.7811293928245,Gradient Boosting | inti+tambahan | target asli
+5,40,8,612.9779447359039,806.6287191787985,Gradient Boosting | inti+tambahan | target asli
+1,40,8,481.4490425142978,609.3695060254863,Gradient Boosting | inti+tambahan | target log
+2,40,8,305.46329942132735,386.1847167336233,Gradient Boosting | inti+tambahan | target log
+3,40,8,520.3260220518275,650.3416405453123,Gradient Boosting | inti+tambahan | target log
+4,40,8,482.3986998918643,658.766368466578,Gradient Boosting | inti+tambahan | target log
+5,40,8,728.6022593766038,947.0261028106327,Gradient Boosting | inti+tambahan | target log

@@ -1,0 +1,14 @@
+konfigurasi,MAE_rata2,MAE_sd_fold,RMSE_rata2,RMSE_sd_fold,R2_gabungan,MAE_20ulang,MAE_20ulang_min,MAE_20ulang_maks,menang_dari_median_20
+Random Forest | inti | target asli,396.28,93.82,509.67,149.65,0.17,395.05,369.29,458.06,20
+Gradient Boosting | inti | target asli,423.09,109.18,541.06,155.8,0.07,405.58,372.14,451.94,20
+Random Forest | inti+tambahan | target asli,441.31,96.91,560.31,139.04,0.02,424.36,384.42,473.07,20
+Random Forest | inti | target log,431.57,145.28,561.85,191.21,-0.03,427.99,399.4,481.25,20
+Gradient Boosting | inti+tambahan | target asli,450.89,107.27,573.55,157.36,-0.04,431.17,380.92,493.22,19
+Gradient Boosting | inti | target log,464.02,148.9,599.68,185.59,-0.15,437.7,399.6,487.55,19
+Random Forest | inti+tambahan | target log,493.4,177.96,635.96,223.31,-0.32,445.6,395.92,508.13,17
+Gradient Boosting | inti+tambahan | target log,503.65,150.92,650.34,199.72,-0.35,456.08,394.3,521.92,17
+Baseline median,503.93,154.74,616.93,188.64,-0.22,485.23,462.56,522.03,0
+Ridge | inti | target asli,522.63,200.75,678.42,233.65,-0.5,536.82,395.52,688.08,4
+Ridge | inti | target log,538.41,185.05,796.99,331.03,-1.15,598.74,444.71,1301.58,1
+Ridge | inti+tambahan | target asli,715.82,428.37,1001.09,795.76,-3.49,731.95,578.75,891.48,0
+Ridge | inti+tambahan | target log,599.29,207.17,754.91,233.59,-0.83,3149.62,612.55,20121.26,0

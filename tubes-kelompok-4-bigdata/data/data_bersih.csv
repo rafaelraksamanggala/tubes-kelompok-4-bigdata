@@ -1,0 +1,201 @@
+test_id,source_id,doi,terverifikasi,jenis_serat,jenis_matriks,arsitektur,metode_manufaktur,standar_uji,metode_reduksi,definisi_prop,vf_persen,suhu_curing_c,waktu_curing_menit,tebal_2h_mm,lebar_b_mm,a0_mm,toughener_asli,gic_prop_jm2,jenis_toughener,kadar_wt_persen,berat_areal_gsm,tebal_film_um,jarak_jahit_mm,tingkat_mutu
+T4-001,S01,10.1016/j.engfracmech.2025.111009,True,Glass,Epoxy,UD,Out-of-autoclave,ISO 15024,MCC,titik atau beban maksimum,61.7,80.0,360.0,4.51,20.0,,Tidak ada,699.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-002,S01,10.1016/j.engfracmech.2025.111009,True,Carbon,Epoxy,UD,Out-of-autoclave,ISO 15024,MCC,titik atau beban maksimum,52.6,80.0,360.0,3.8,20.0,,Tidak ada,269.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-003,S02,10.3390/polym18202515,True,Carbon,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Tidak ada,511.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-004,S02,10.3390/polym18202515,True,Carbon,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer epoxy murni,510.0,lapisan resin/adhesif,0.0,0.0,,0.0,A
+T4-005,S02,10.3390/polym18202515,True,Carbon,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.3 wt%,771.0,nanopengisi,0.3,0.0,0.0,0.0,A
+T4-006,S02,10.3390/polym18202515,True,Carbon,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.5 wt%,529.0,nanopengisi,0.5,0.0,0.0,0.0,A
+T4-007,S02,10.3390/polym18202515,True,Glass,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Tidak ada,1175.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-008,S02,10.3390/polym18202515,True,Glass,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer epoxy murni,1152.0,lapisan resin/adhesif,0.0,0.0,,0.0,A
+T4-009,S02,10.3390/polym18202515,True,Glass,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.3 wt%,1593.0,nanopengisi,0.3,0.0,0.0,0.0,A
+T4-010,S02,10.3390/polym18202515,True,Glass,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.5 wt%,1215.0,nanopengisi,0.5,0.0,0.0,0.0,A
+T4-011,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Tidak ada,886.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-012,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer epoxy murni,838.0,lapisan resin/adhesif,0.0,0.0,,0.0,A
+T4-013,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.3 wt%,1099.0,nanopengisi,0.3,0.0,0.0,0.0,A
+T4-014,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.5 wt%,894.0,nanopengisi,0.5,0.0,0.0,0.0,A
+T4-015,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Tidak ada,976.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-016,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer epoxy murni,965.0,lapisan resin/adhesif,0.0,0.0,,0.0,A
+T4-017,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.3 wt%,1352.0,nanopengisi,0.3,0.0,0.0,0.0,A
+T4-018,S02,10.3390/polym18202515,True,Hybrid,Epoxy,Lainnya,Compression molding,ASTM D5528,MBT,plateau R-curve,,150.0,30.0,3.5,25.0,60.0,Interlayer MWCNT 0.5 wt%,1139.0,nanopengisi,0.5,0.0,0.0,0.0,A
+T4-019,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Tidak ada,602.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-020,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Veil TPPI 5 gsm,928.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,A
+T4-021,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Veil TPPI 10 gsm,1334.0,veil/nanoserat polimer,0.0,10.0,0.0,0.0,A
+T4-022,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Veil TPPI 15 gsm,1542.0,veil/nanoserat polimer,0.0,15.0,0.0,0.0,A
+T4-023,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Veil TPPI 20 gsm,1265.0,veil/nanoserat polimer,0.0,20.0,0.0,0.0,A
+T4-024,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Tidak ada,640.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-025,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Tidak ada,699.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-026,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Veil TPPI 15 gsm,1832.0,veil/nanoserat polimer,0.0,15.0,0.0,0.0,A
+T4-027,S03,10.3390/ma14102695,True,Carbon,Lainnya,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,370.0,120.0,,,50.0,Veil TPPI 15 gsm,2237.0,veil/nanoserat polimer,0.0,15.0,0.0,0.0,A
+T4-032,S05,10.3390/polym18050572,True,Glass,Epoxy,Lainnya,VARTM / infusion,ASTM D5528,MBT,tidak jelas,,,4320.0,3.0,,,Tidak ada,26.5,tidak ada,0.0,0.0,0.0,0.0,A
+T4-033,S05,10.3390/polym18050572,True,Glass,Epoxy,Lainnya,VARTM / infusion,ASTM D5528,MBT,tidak jelas,,,4320.0,3.0,,,Stitching pola AV,380.8,jahitan,0.0,0.0,0.0,,A
+T4-034,S05,10.3390/polym18050572,True,Glass,Epoxy,Lainnya,VARTM / infusion,ASTM D5528,MBT,tidak jelas,,,4320.0,3.0,,,Stitching pola BV,415.2,jahitan,0.0,0.0,0.0,,A
+T4-035,S05,10.3390/polym18050572,True,Glass,Epoxy,Lainnya,VARTM / infusion,ASTM D5528,MBT,tidak jelas,,,4320.0,3.0,,,Stitching pola CV,519.2,jahitan,0.0,0.0,0.0,,A
+T4-039,S07,10.1016/j.compositesa.2024.108308,True,Carbon,Lainnya,NR,Compression molding,NR,NR,rata-rata rentang rambat,,,,,,,Tidak ada,1300.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-040,S07,10.1016/j.compositesa.2024.108308,True,Carbon,Lainnya,NR,Compression molding,NR,NR,rata-rata rentang rambat,,,,,,,Tidak ada,1230.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-041,S07,10.1016/j.compositesa.2024.108308,True,Carbon,Lainnya,NR,Compression molding,NR,NR,rata-rata rentang rambat,,,,,,,Tidak ada,720.0,tidak ada,0.0,0.0,0.0,0.0,A
+T4-042,S08,10.3390/polym17243299,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,51.0,120.0,60.0,3.36,25.0,50.0,Tidak ada,420.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-043,S08,10.3390/polym17243299,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,51.0,120.0,60.0,3.36,25.0,50.0,rGO 0.5 wt%,570.0,nanopengisi,0.5,0.0,0.0,0.0,B
+T4-044,S08,10.3390/polym17243299,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,51.0,120.0,60.0,3.36,25.0,50.0,HDPlas (GNP-COOH) 0.5 wt%,700.0,nanopengisi,0.5,0.0,0.0,0.0,B
+T4-045,S09,10.1016/j.compscitech.2020.108067,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MCC,rata-rata rentang rambat,,100.0,240.0,4.0,20.0,,Tidak ada,369.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-046,S09,10.1016/j.compscitech.2020.108067,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MCC,rata-rata rentang rambat,,100.0,240.0,4.0,20.0,,Veil PPS 10 gsm (Optiveil),522.0,veil/nanoserat polimer,0.0,10.0,0.0,0.0,B
+T4-047,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,Tidak ada,612.3,tidak ada,0.0,0.0,0.0,0.0,B
+T4-048,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,Tidak ada,555.5,tidak ada,0.0,0.0,0.0,0.0,B
+T4-049,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,Tidak ada,508.1,tidak ada,0.0,0.0,0.0,0.0,B
+T4-050,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,Tidak ada,482.3,tidak ada,0.0,0.0,0.0,0.0,B
+T4-051,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,CNF 0.25 wt% (lapisan tengah),695.3,nanopengisi,0.25,0.0,0.0,0.0,B
+T4-052,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,CNF 0.25 wt% (lapisan tengah),659.7,nanopengisi,0.25,0.0,0.0,0.0,B
+T4-053,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,CNF 0.25 wt% (lapisan tengah),639.5,nanopengisi,0.25,0.0,0.0,0.0,B
+T4-054,S10,10.1016/j.engfracmech.2020.106908,False,Glass,Epoxy,UD,Hand lay-up,ASTM D5528,MBT,plateau R-curve,46.1,110.0,120.0,4.7,25.0,50.0,CNF 0.25 wt% (lapisan tengah),639.8,nanopengisi,0.25,0.0,0.0,0.0,B
+T4-063,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,242.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-064,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,297.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-065,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,577.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-066,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,266.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-067,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,316.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-068,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,390.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-069,S13,https://ntrs.nasa.gov/api/citations/20050192417/downloads/20050192417.pdf,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,,,,25.4,,Tidak ada,709.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-070,S14,10.1007/s10853-019-04340-8,False,Glass,Epoxy,UD,Hand lay-up,ISO 15024,Lainnya,titik atau beban maksimum,65.8,160.0,240.0,,,55.0,Tidak ada,315.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-071,S14,10.1007/s10853-019-04340-8,False,Glass,Epoxy,UD,Hand lay-up,ISO 15024,Lainnya,titik atau beban maksimum,64.7,160.0,240.0,,,55.0,CNT 0.1 wt%,526.0,nanopengisi,0.1,0.0,0.0,0.0,B
+T4-072,S14,10.1007/s10853-019-04340-8,False,Glass,Epoxy,UD,Hand lay-up,ISO 15024,Lainnya,titik atau beban maksimum,68.4,160.0,240.0,,,55.0,GNP 0.25 wt%,548.0,nanopengisi,0.25,0.0,0.0,0.0,B
+T4-073,S14,10.1007/s10853-019-04340-8,False,Glass,Epoxy,UD,Hand lay-up,ISO 15024,Lainnya,titik atau beban maksimum,67.3,160.0,240.0,,,55.0,BNNT 0.1 + GNP 0.25 wt%,563.0,nanopengisi,0.35,0.0,0.0,0.0,B
+T4-074,S14,10.1007/s10853-019-04340-8,False,Glass,Epoxy,UD,Hand lay-up,ISO 15024,Lainnya,titik atau beban maksimum,65.6,160.0,240.0,,,55.0,BNNS 0.1 + CNT 0.1 wt%,605.0,nanopengisi,0.2,0.0,0.0,0.0,B
+T4-077,S16,10.3390/jcs4020066,False,Natural,Epoxy,UD,RTM,ASTM D5528,MBT,plateau R-curve,41.0,,,,,42.0,Tidak ada,903.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-085,S19,10.3390/oceans1040015,False,Carbon,Epoxy,UD,VARTM / infusion,ISO 15024,CC,rata-rata rentang rambat,62.0,120.0,120.0,3.4,20.0,70.0,Tidak ada,799.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-086,S19,10.3390/oceans1040015,False,Carbon,Epoxy,UD,VARTM / infusion,ISO 15024,CC,rata-rata rentang rambat,62.0,120.0,120.0,3.4,20.0,70.0,Tidak ada,600.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-087,S19,10.3390/oceans1040015,False,Carbon,Epoxy,UD,VARTM / infusion,ISO 15024,CC,rata-rata rentang rambat,62.0,120.0,120.0,3.4,20.0,70.0,Tidak ada,564.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-094,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Tidak ada,558.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-095,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Nanofiber Nomex (kode C-NX),188.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-096,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Nanofiber NBR/Nomex (kode C-40/60),887.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-097,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Nanofiber NBR/Nomex (kode C-50/50),1028.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-098,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Nanofiber NBR/Nomex (kode C-60/40_f),1161.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-099,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Nanofiber NBR/Nomex (kode C-60/40_m),1252.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-100,S22,10.1021/acsami.1c17643,False,Carbon,Epoxy,Plain weave,Autoclave,NR,NR,rata-rata rentang rambat,,135.0,120.0,,,,Nanofiber NBR/Nomex (kode C-60/40_c),1559.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-101,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,Tidak ada,470.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-102,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PA66 1.5 g/m2,446.0,veil/nanoserat polimer,0.0,1.5,0.0,0.0,B
+T4-103,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PA66 4.5 g/m2,442.0,veil/nanoserat polimer,0.0,4.5,0.0,0.0,B
+T4-104,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PA66 9 g/m2,440.0,veil/nanoserat polimer,0.0,9.0,0.0,0.0,B
+T4-105,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PA66+PVB bergantian 9 g/m2,172.0,veil/nanoserat polimer,0.0,9.0,0.0,0.0,B
+T4-106,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PA66 inti/PVB kulit 9 g/m2,169.0,veil/nanoserat polimer,0.0,9.0,0.0,0.0,B
+T4-107,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,Mikrofiber PVB 4.5 g/m2,491.0,veil/nanoserat polimer,0.0,4.5,0.0,0.0,B
+T4-108,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,Nanofiber PVB 4.3 g/m2,521.0,veil/nanoserat polimer,0.0,4.3,0.0,0.0,B
+T4-109,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PA66+AgNO3 3.8 g/m2,432.0,veil/nanoserat polimer,0.0,3.8,0.0,0.0,B
+T4-110,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PCL 4.2 g/m2,525.0,veil/nanoserat polimer,0.0,4.2,0.0,0.0,B
+T4-111,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PES 3.6 g/m2,225.0,veil/nanoserat polimer,0.0,3.6,0.0,0.0,B
+T4-112,S23,https://researchcommons.waikato.ac.nz/bitstreams/d48e98ee-aeaa-4b8e-821e-dabc1a13af0c/download,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,55.0,120.0,90.0,3.7,20.0,50.0,PAI 4.1 g/m2,150.0,veil/nanoserat polimer,0.0,4.1,0.0,0.0,B
+T4-113,S24,10.3390/polym15102403,False,Carbon,PA,Lainnya,Lainnya,ISO 15024,Lainnya,rata-rata rentang rambat,,,,5.0,25.0,50.0,Tidak ada,2146.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-114,S24,10.3390/polym15102403,False,Carbon,PA,Lainnya,Lainnya,ISO 15024,Lainnya,rata-rata rentang rambat,,,,5.0,25.0,50.0,Tidak ada,1720.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-115,S24,10.3390/polym15102403,False,Carbon,PA,Lainnya,Lainnya,ISO 15024,Lainnya,rata-rata rentang rambat,,,,5.0,25.0,50.0,Tidak ada,1758.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-116,S25,https://core.ac.uk/download/55756131.pdf,False,Carbon,PPS,Satin,Compression molding,ASTM D5528,Lainnya,titik atau beban maksimum,,310.0,,,22.6,52.4,Tidak ada,953.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-117,S26,https://core.ac.uk/download/55732623.pdf,False,Carbon,PPS,Satin,Lainnya,ASTM D5528,Lainnya,titik atau beban maksimum,,,,,,,Tidak ada,1012.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-118,S27,10.1002/pc.29124,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,plateau R-curve,,127.0,60.0,3.7,20.0,50.0,Tidak ada,754.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-119,S27,10.1002/pc.29124,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,plateau R-curve,,127.0,60.0,3.7,20.0,50.0,Tidak ada,866.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-120,S27,10.1002/pc.29124,False,Carbon,Epoxy,UD,Autoclave,ASTM D5528,MBT,plateau R-curve,,127.0,60.0,3.7,20.0,50.0,Tidak ada,947.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-125,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Tidak ada,1300.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-126,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Film PEEK Victrex APTIV 1 x 38 µm,1550.0,film termoplastik,0.0,0.0,38.0,0.0,B
+T4-127,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Film PEEK Victrex APTIV 2 x 38 µm,1890.0,film termoplastik,0.0,0.0,76.0,0.0,B
+T4-128,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Film PEEK Victrex APTIV 3 x 38 µm,2050.0,film termoplastik,0.0,0.0,114.0,0.0,B
+T4-129,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Film PEEK Victrex APTIV 4 x 38 µm,2220.0,film termoplastik,0.0,0.0,152.0,0.0,B
+T4-130,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Film PEEK Victrex APTIV 5 x 38 µm,2610.0,film termoplastik,0.0,0.0,190.0,0.0,B
+T4-131,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Autoclave,ISO 15024,Lainnya,titik atau beban maksimum,,380.0,,,20.0,,Film PEEK Victrex APTIV 6 x 38 µm,2660.0,film termoplastik,0.0,0.0,228.0,0.0,B
+T4-132,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Compression molding,ISO 15024,Lainnya,titik atau beban maksimum,,,,,20.0,,Tidak ada,1190.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-133,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Compression molding,ISO 15024,Lainnya,titik atau beban maksimum,,,,,20.0,,Film PEEK Victrex APTIV 1 x 38 µm,1510.0,film termoplastik,0.0,0.0,38.0,0.0,B
+T4-135,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Lainnya,ISO 15024,Lainnya,titik atau beban maksimum,,400.0,,,20.0,,Tidak ada,1250.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-136,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Lainnya,ISO 15024,Lainnya,titik atau beban maksimum,,400.0,,,20.0,,Film PEEK Victrex APTIV 1 x 38 µm,1600.0,film termoplastik,0.0,0.0,38.0,0.0,B
+T4-137,S29,10.1016/j.compositesa.2018.02.035,False,Carbon,PEEK,UD,Lainnya,ISO 15024,Lainnya,titik atau beban maksimum,,400.0,,,20.0,,Film PEEK Victrex APTIV 1 x 100 µm,1840.0,film termoplastik,0.0,0.0,100.0,0.0,B
+T4-166,S33,10.1007/s10443-021-10000-5,False,Glass,Lainnya,UD,VARTM / infusion,ASTM D5528,MBT,plateau R-curve,55.0,24.0,,3.8,,48.0,Tidak ada,940.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-167,S33,10.1007/s10443-021-10000-5,False,Glass,Lainnya,UD,VARTM / infusion,ASTM D5528,MBT,plateau R-curve,55.0,50.0,,3.8,,48.0,Tidak ada,1330.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-168,S33,10.1007/s10443-021-10000-5,False,Glass,Lainnya,UD,VARTM / infusion,ASTM D5528,MBT,plateau R-curve,55.0,80.0,,3.8,,48.0,Tidak ada,1560.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-169,S34,10.3390/jcs7060235,False,Carbon,Epoxy,Twill,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,140.0,60.0,4.0,25.0,65.0,Tidak ada,199.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-170,S34,10.3390/jcs7060235,False,Carbon,Epoxy,Twill,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,140.0,60.0,4.0,25.0,65.0,Lapisan GNP semprot (kode LW-GNP),101.0,nanopengisi,,0.0,0.0,0.0,B
+T4-171,S34,10.3390/jcs7060235,False,Carbon,Epoxy,Twill,Autoclave,ASTM D5528,MBT,rata-rata rentang rambat,,140.0,60.0,4.0,25.0,65.0,Lapisan GNP semprot (kode HW-GNP),128.0,nanopengisi,,0.0,0.0,0.0,B
+T4-189,S40,10.3390/polym17212937,False,Carbon,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,,,,,,Tidak ada,603.1,tidak ada,0.0,0.0,0.0,0.0,B
+T4-190,S40,10.3390/polym17212937,False,Glass,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,,,,,,Tidak ada,540.8,tidak ada,0.0,0.0,0.0,0.0,B
+T4-191,S40,10.3390/polym17212937,False,Hybrid,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,,,,,,Tidak ada,636.4,tidak ada,0.0,0.0,0.0,0.0,B
+T4-192,S40,10.3390/polym17212937,False,Hybrid,Epoxy,Plain weave,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,,,,,,,Tidak ada,612.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-195,S42,10.1016/j.matdes.2021.110189,False,Carbon,PEEK,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,66.0,,,,25.0,,Tidak ada,992.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-196,S42,10.1016/j.matdes.2021.110189,False,Carbon,PEEK,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,57.0,,,,25.0,,Film PEI ULTEM 1000B 0.125 mm di mid-plane,1088.0,film termoplastik,0.0,0.0,125.0,0.0,B
+T4-209,S47,10.3390/ma14092103,False,Carbon,Epoxy,UD,Out-of-autoclave,ASTM D5528,MBT,rata-rata rentang rambat,53.3,135.0,120.0,3.52,,47.5,Tidak ada,1684.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-210,S47,10.3390/ma14092103,False,Glass,Epoxy,UD,Out-of-autoclave,ASTM D5528,MBT,rata-rata rentang rambat,51.1,135.0,120.0,3.47,,47.5,Tidak ada,2067.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-253,S55,10.3390/polym14030506,False,Carbon,PA,UD,Lainnya,ISO 15024,Lainnya,plateau R-curve,35.0,,,3.0,,,Tidak ada,1720.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-254,S56,10.1016/j.compstruct.2020.112699,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,rata-rata rentang rambat,,180.0,90.0,,,,Veil hybrid PPS 5 gsm + PA 10 gsm,359.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-255,S56,10.1016/j.compstruct.2020.112699,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,rata-rata rentang rambat,,180.0,90.0,,,,Veil hybrid PPS 10 gsm + PA 10 gsm,461.0,veil/nanoserat polimer,0.0,10.0,0.0,0.0,B
+T4-256,S56,10.1016/j.compstruct.2020.112699,False,Carbon,Epoxy,NCF,RTM,ISO 15024,NR,rata-rata rentang rambat,,180.0,90.0,,,,Tidak ada,463.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-257,S56,10.1016/j.compstruct.2020.112699,False,Carbon,Epoxy,NCF,RTM,ISO 15024,NR,rata-rata rentang rambat,,180.0,90.0,,,,Veil hybrid PPS 5 gsm + PA 10 gsm,1366.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-258,S56,10.1016/j.compstruct.2020.112699,False,Carbon,Epoxy,NCF,RTM,ISO 15024,NR,rata-rata rentang rambat,,180.0,90.0,,,,Veil hybrid PPS 10 gsm + PA 10 gsm,1357.0,veil/nanoserat polimer,0.0,10.0,0.0,0.0,B
+T4-259,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Tidak ada,171.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-260,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm,264.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-261,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + MWCNT 0.25 g/m2,293.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-262,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + MWCNT 0.6 g/m2,299.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-263,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + MWCNT 1.1 g/m2,181.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-264,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + MWCNT 1.45 g/m2,147.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-265,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + GNP 0.25 g/m2,249.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-266,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + GNP 0.5 g/m2,228.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-267,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + GNP 1.0 g/m2,207.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-268,S57,10.1016/j.compstruct.2019.111767,False,Carbon,Epoxy,UD,Lainnya,ISO 15024,NR,plateau R-curve,,180.0,120.0,,,,Veil PPS 5 gsm + GNP 1.65 g/m2,217.0,veil/nanoserat polimer,0.0,5.0,0.0,0.0,B
+T4-269,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Tidak ada,350.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-270,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Nanofiber PEO,1299.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-271,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Nanofiber PEO + graphene 5 wt%,1098.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-272,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Nanofiber PCL,781.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-273,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Nanofiber PCL + graphene 5 wt%,331.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-274,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Nanofiber Nylon 66,644.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-275,S58,10.3390/polym14245565,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,20.0,45.0,Nanofiber Nylon 66 + graphene 5 wt%,249.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-278,S60,10.1016/j.matdes.2020.109049,False,Carbon,Epoxy,Plain weave,Autoclave,ASTM D5528,Lainnya,rata-rata rentang rambat,,135.0,120.0,,,,Tidak ada,642.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-279,S61,10.1016/j.compositesb.2025.112131,False,Glass,Lainnya,Lainnya,Hand lay-up,ASTM D5528,Lainnya,plateau R-curve,,,,7.68,19.68,,Tidak ada,2080.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-280,S61,10.1016/j.compositesb.2025.112131,False,Glass,Lainnya,Lainnya,Hand lay-up,ASTM D5528,Lainnya,plateau R-curve,,120.0,420.0,7.68,19.68,,Tidak ada,1921.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-281,S61,10.1016/j.compositesb.2025.112131,False,Glass,Lainnya,Lainnya,Hand lay-up,ASTM D5528,Lainnya,plateau R-curve,,,,7.68,19.68,,Tidak ada,1484.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-282,S61,10.1016/j.compositesb.2025.112131,False,Glass,Lainnya,Lainnya,Hand lay-up,ASTM D5528,Lainnya,plateau R-curve,,,,7.68,19.68,,Tidak ada,2854.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-283,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Tidak ada,1246.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-284,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Tidak ada,867.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-285,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,CSR 4 wt%,1538.0,pengubah matriks (karet/termoplastik),4.0,0.0,0.0,0.0,B
+T4-286,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,CSR 4 wt%,1192.0,pengubah matriks (karet/termoplastik),4.0,0.0,0.0,0.0,B
+T4-287,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,CSR 8 wt%,1680.0,pengubah matriks (karet/termoplastik),8.0,0.0,0.0,0.0,B
+T4-288,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,CSR 8 wt%,1095.0,pengubah matriks (karet/termoplastik),8.0,0.0,0.0,0.0,B
+T4-289,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika nano 4 wt%,1170.0,nanopengisi,4.0,0.0,0.0,0.0,B
+T4-290,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika nano 4 wt%,1182.0,nanopengisi,4.0,0.0,0.0,0.0,B
+T4-291,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika nano 8 wt%,1311.0,nanopengisi,8.0,0.0,0.0,0.0,B
+T4-292,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika nano 8 wt%,1072.0,nanopengisi,8.0,0.0,0.0,0.0,B
+T4-293,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika 4 + CSR 4 wt%,1624.0,pengubah matriks (karet/termoplastik),8.0,0.0,0.0,0.0,B
+T4-294,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika 4 + CSR 4 wt%,1188.0,pengubah matriks (karet/termoplastik),8.0,0.0,0.0,0.0,B
+T4-295,S62,10.1007/s10853-016-0468-5,False,Carbon,Epoxy,NCF,VARTM / infusion,ISO 15024,Lainnya,plateau R-curve,,110.0,420.0,3.0,20.0,,Silika 4 + CSR 8 wt%,1851.0,pengubah matriks (karet/termoplastik),12.0,0.0,0.0,0.0,B
+T4-301,S63,10.3390/jcs10020112,False,Carbon,Epoxy,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,,140.0,480.0,3.0,25.0,25.0,Tidak ada,2518.93,tidak ada,0.0,0.0,0.0,0.0,B
+T4-302,S63,10.3390/jcs10020112,False,Carbon,Epoxy,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,,140.0,480.0,3.0,25.0,25.0,Tidak ada,1697.52,tidak ada,0.0,0.0,0.0,0.0,B
+T4-303,S63,10.3390/jcs10020112,False,Carbon,Epoxy,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,,140.0,480.0,3.0,25.0,25.0,Tidak ada,1571.15,tidak ada,0.0,0.0,0.0,0.0,B
+T4-304,S63,10.3390/jcs10020112,False,Carbon,Epoxy,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,,140.0,480.0,3.0,25.0,25.0,Tidak ada,587.38,tidak ada,0.0,0.0,0.0,0.0,B
+T4-305,S63,10.3390/jcs10020112,False,Carbon,Epoxy,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,,140.0,480.0,3.0,25.0,25.0,Tidak ada,425.93,tidak ada,0.0,0.0,0.0,0.0,B
+T4-306,S63,10.3390/jcs10020112,False,Carbon,Epoxy,UD,Autoclave,Lainnya,Area,rata-rata rentang rambat,,140.0,480.0,3.0,25.0,25.0,Tidak ada,652.65,tidak ada,0.0,0.0,0.0,0.0,B
+T4-380,S83,10.3390/ma16196611,False,Glass,Epoxy,Plain weave,Compression molding,NR,NR,rata-rata rentang rambat,,140.0,480.0,,20.0,35.0,Tidak ada,760.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-381,S83,10.3390/ma16196611,False,Glass,Epoxy,Plain weave,Compression molding,NR,NR,rata-rata rentang rambat,,140.0,480.0,,20.0,35.0,CTBN 8%,1180.0,pengubah matriks (karet/termoplastik),8.0,0.0,0.0,0.0,B
+T4-382,S83,10.3390/ma16196611,False,Glass,Epoxy,Plain weave,Compression molding,NR,NR,rata-rata rentang rambat,,140.0,480.0,,20.0,35.0,CTBN 8% + SiO2 0.25,1280.0,pengubah matriks (karet/termoplastik),8.25,0.0,0.0,0.0,B
+T4-383,S83,10.3390/ma16196611,False,Glass,Epoxy,Plain weave,Compression molding,NR,NR,rata-rata rentang rambat,,140.0,480.0,,20.0,35.0,CTBN 8% + SiO2 0.5,1420.0,pengubah matriks (karet/termoplastik),8.5,0.0,0.0,0.0,B
+T4-384,S83,10.3390/ma16196611,False,Glass,Epoxy,Plain weave,Compression molding,NR,NR,rata-rata rentang rambat,,140.0,480.0,,20.0,35.0,CTBN 8% + SiO2 0.75,1370.0,pengubah matriks (karet/termoplastik),8.75,0.0,0.0,0.0,B
+T4-385,S83,10.3390/ma16196611,False,Glass,Epoxy,Plain weave,Compression molding,NR,NR,rata-rata rentang rambat,,140.0,480.0,,20.0,35.0,CTBN 8% + SiO2 1.0,1430.0,pengubah matriks (karet/termoplastik),9.0,0.0,0.0,0.0,B
+T4-420,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,40.61,20.0,10080.0,,25.5,50.0,Tidak ada,587.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-421,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,39.31,20.0,10080.0,,25.5,50.0,S-MWCNT-COOH 1 wt%,744.0,nanopengisi,1.0,0.0,0.0,0.0,B
+T4-422,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,38.35,20.0,10080.0,,25.5,50.0,MWCNT 1 wt%,751.0,nanopengisi,1.0,0.0,0.0,0.0,B
+T4-423,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,39.94,20.0,10080.0,,25.5,50.0,GnPs 1 wt%,901.0,nanopengisi,1.0,0.0,0.0,0.0,B
+T4-424,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,40.63,20.0,10080.0,,25.5,50.0,Tidak ada,500.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-425,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,39.5,20.0,10080.0,,25.5,50.0,S-MWCNT-COOH 1 wt%,704.0,nanopengisi,1.0,0.0,0.0,0.0,B
+T4-426,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,38.54,20.0,10080.0,,25.5,50.0,MWCNT 1 wt%,687.0,nanopengisi,1.0,0.0,0.0,0.0,B
+T4-427,S97,10.3390/polym12112512,False,Carbon,Epoxy,Plain weave,Hand lay-up,ASTM D5528,MCC,titik atau beban maksimum,39.07,20.0,10080.0,,25.5,50.0,GnPs 1 wt%,725.0,nanopengisi,1.0,0.0,0.0,0.0,B
+T4-436,S100,10.3390/polym18111366,False,Carbon,Epoxy,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,60.9,135.0,90.0,3.4,21.0,50.0,Tidak ada,278.7,tidak ada,0.0,0.0,0.0,0.0,B
+T4-437,S100,10.3390/polym18111366,False,Carbon,Epoxy,UD,Compression molding,ASTM D5528,MBT,rata-rata rentang rambat,60.9,170.0,120.0,3.4,21.0,50.0,Tidak ada,486.7,tidak ada,0.0,0.0,0.0,0.0,B
+T4-444,S104,10.3390/su17156967,False,Natural,Lainnya,NCF,VARTM / infusion,ASTM D5528,MBT,rata-rata rentang rambat,53.0,,,3.39,20.0,50.0,Tidak ada,1242.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-445,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,248.7,tidak ada,0.0,0.0,0.0,0.0,B
+T4-446,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,245.2,tidak ada,0.0,0.0,0.0,0.0,B
+T4-447,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,210.2,tidak ada,0.0,0.0,0.0,0.0,B
+T4-448,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,222.4,tidak ada,0.0,0.0,0.0,0.0,B
+T4-449,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,621.7,tidak ada,0.0,0.0,0.0,0.0,B
+T4-450,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,355.5,tidak ada,0.0,0.0,0.0,0.0,B
+T4-451,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,371.3,tidak ada,0.0,0.0,0.0,0.0,B
+T4-452,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,322.2,tidak ada,0.0,0.0,0.0,0.0,B
+T4-453,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,352.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-454,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,436.1,tidak ada,0.0,0.0,0.0,0.0,B
+T4-455,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,371.3,tidak ada,0.0,0.0,0.0,0.0,B
+T4-456,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,346.8,tidak ada,0.0,0.0,0.0,0.0,B
+T4-457,S105,https://apps.dtic.mil/sti/citations/ada232761,False,Carbon,Epoxy,UD,Autoclave,NR,Lainnya,rata-rata rentang rambat,,179.0,120.0,4.32,12.7,,Tidak ada,439.6,tidak ada,0.0,0.0,0.0,0.0,B
+T4-477,S106,10.3390/ma4111967,False,Carbon,Epoxy,Twill,Out-of-autoclave,Lainnya,Lainnya,rata-rata rentang rambat,,150.0,10.0,3.5,20.0,60.0,Tidak ada,1000.0,tidak ada,0.0,0.0,0.0,0.0,B
+T4-478,S106,10.3390/ma4111967,False,Carbon,Epoxy,Twill,Out-of-autoclave,Lainnya,Lainnya,rata-rata rentang rambat,,150.0,10.0,3.5,20.0,60.0,Membran phenoxy 0.5 wt%,1130.0,veil/nanoserat polimer,0.5,,0.0,0.0,B
+T4-479,S106,10.3390/ma4111967,False,Carbon,Epoxy,Twill,Out-of-autoclave,Lainnya,Lainnya,rata-rata rentang rambat,,150.0,10.0,3.5,20.0,60.0,Membran phenoxy 1.0 wt%,1260.0,veil/nanoserat polimer,1.0,,0.0,0.0,B
+T4-480,S106,10.3390/ma4111967,False,Carbon,Epoxy,Twill,Out-of-autoclave,Lainnya,Lainnya,rata-rata rentang rambat,,150.0,10.0,3.5,20.0,60.0,Membran phenoxy 1.5 wt%,1460.0,veil/nanoserat polimer,1.5,,0.0,0.0,B
+T4-481,S106,10.3390/ma4111967,False,Carbon,Epoxy,Twill,Out-of-autoclave,Lainnya,Lainnya,rata-rata rentang rambat,,150.0,10.0,3.5,20.0,60.0,Membran phenoxy 2.0 wt%,2180.0,veil/nanoserat polimer,2.0,,0.0,0.0,B
+T4-491,S109,10.3390/jcs9080414,False,Carbon,Epoxy,UD,Autoclave,NR,MCC,rata-rata rentang rambat,60.0,130.0,,,,,Mesh PA N-NO175T,336.0,veil/nanoserat polimer,0.0,,0.0,0.0,B
+T4-498,S111,10.3390/polym18233002,False,Carbon,Epoxy,Twill,NR,ASTM D5528,MBT,rata-rata rentang rambat,,,,,,53.98,Tidak ada,549.0,tidak ada,0.0,0.0,0.0,0.0,B
